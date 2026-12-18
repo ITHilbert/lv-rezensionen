@@ -22,6 +22,9 @@ Nach `composer update ithilbert/rezensionen` sind im Host keine Schritte nötig 
 ## Namespace
 `ITHilbert\Rezensionen`
 
+## Datenquelle
+Die Rezensionen kommen aus der Config `rezensionen.rezensionen` (`Rezension::getRezensionen()`). Die Migration `2024_01_01_000000_create_rezensionen_table.php` legt zwar eine Tabelle `rezensionen` an, das Paket liest sie aber nicht. Die Migration bleibt, weil bestehende Apps die Tabelle schon haben; entfernt wird sie frühestens mit einer Major-Version.
+
 
 ## Slider und Barrierefreiheit
 
