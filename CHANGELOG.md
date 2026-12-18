@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unveröffentlicht]
+
+### Doku
+- README, Abschnitt „Datenquelle“: Die Tabelle `rezensionen` wird angelegt, aber nicht gelesen; die Daten kommen aus `config('rezensionen.rezensionen')` (#4264).
+
 ## [1.2.1] – 2026-11-13
 
 ### Geändert
